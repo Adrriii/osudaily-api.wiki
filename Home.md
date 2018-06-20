@@ -28,7 +28,7 @@ Retrieve general user data, with also the possibility of retrieving all the coll
 ###### Parameters
 - `k` - api key **(required)**.
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, all modes are returned by default.
-- `min` - minimized. Optional, specifies wether you'll get the full history or just the latest data. Only the latest data is return by default. Set it to 0 to get the full history.
+- `min` - minimized. Optional, specifies wether you'll get the full history or just the latest data. Only the latest data is returned by default. Set it to 0 to get the full history.
 ###### Response
 A JSON string containing the user's information, and his data in all modes / the specified mode.
 ```javascript
