@@ -59,3 +59,53 @@ A JSON string containing the user's information, and his data in all modes / the
         },{...}]
 }]
 ```
+
+## Millions
+
+### /api/million
+
+##### Overview
+Retrieve general osu!mania millions data.
+
+###### URL
+    /api/million
+###### Parameters
+- `k` - api key **(required)**.
+- `t` - type of data to return **(required)** See below
+###### Parameters when t = "c" (Millions count for a specified user)
+- `u` - osu_id of the user **(required)**.
+###### Parameters when t = "l" : (List of millions for a specified user)
+- `u` - osu_id of the user **(required)**.
+###### Parameters when t = "t" (Top millions farmers)
+- `n` - The number of users in the leaderboard. Optional, set to 50 by default.
+
+###### Response
+A JSON string containing the information. Depends on the specified type.
+
+###### Response when t = "c"
+```javascript
+[{
+	"osu_id"      : "4579132",                   // The osu! user ID
+	"count"       : "142",                       // The user's millions count
+}]
+```
+
+###### Response when t = "l"
+```javascript
+[{
+	"osu_id"      : "4579132",                   // The osu! user ID
+	"beatmap_ids" : ["9908","18773","18774",...] // List of beatmap difficulty IDs the user has a million on
+}]
+```
+
+###### Response when t = "t"
+```javascript
+[{
+        // The list of users, from first to last
+	[
+	    "username" : "GrilledCheeese",           // The user's username
+	    "osu_id"   : "4937439",                  // The osu! user ID
+	    "count"    : "8450",                     // The user's millions count
+        ],[...]
+}]
+```
