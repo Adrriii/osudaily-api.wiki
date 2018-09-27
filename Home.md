@@ -27,6 +27,7 @@ Retrieve general user data, with also the possibility of retrieving all the coll
     /api/user
 ###### Parameters
 - `k` - api key **(required)**.
+- `u` - user osu_id **(required)**
 - `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, all modes are returned by default.
 - `min` - minimized. Optional, specifies wether you'll get the full history or just the latest data. Only the latest data is returned by default. Set it to 0 to get the full history.
 ###### Response
