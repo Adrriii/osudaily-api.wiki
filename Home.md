@@ -126,22 +126,24 @@ Retrieve the top users from the latest version of my database
 A JSON string containing every user's latest information. The rank can be incorrect depending on osu! api, it is better to recalculate it.
 ```javascript
 [{
-	"osu_id"      : "4579132",            // The osu! user ID
-	"username"    : "Adri",               // The osu! username
-	"country"     : "1",                  // The user's country, according to the osu!daily country list (see below)
-        "pp"          : "6569.37"             // The amount of pp (float)
-        "rankworld"   : "1306"                // The world rank (int)
-        "rankcountry" : "25"                  // The country rank (int)
-        "rankedscore" : "6258466818"          // The ranked score (bigint)
-        "totalscore"  : "19590450641"         // The total score (bigint)
-        "accuracy"    : "95.4759"             // The accuracy (float)
-        "playcount"   : "33653"               // The number of plays (int)
-        "level"       : "99.2043"             // The level (float)
-        "SS"          : "4084"                // The number of SS ranks (int)
-        "S"           : "2093"                // The number of S ranks (int)
-        "A"           : "178"                 // The number of A ranks (int)
-        "playtime"    : "2720552"             // The number of seconds the user has played in ranked and loved maps (int)
-	"last_update" : "YYYY-MM-DD HH:mm:ss" // The last update's timestamp
-        
+       // The list of users ordered by PP
+       [
+            "osu_id"      : "4579132",            // The osu! user ID
+	    "username"    : "Adri",               // The osu! username
+	    "country"     : "1",                  // The user's country, according to the osu!daily country list (see below)
+            "pp"          : "6569.37"             // The amount of pp (float)
+            "rankworld"   : "1306"                // The world rank (int)
+            "rankcountry" : "25"                  // The country rank (int)
+            "rankedscore" : "6258466818"          // The ranked score (bigint)
+            "totalscore"  : "19590450641"         // The total score (bigint)
+            "accuracy"    : "95.4759"             // The accuracy (float)
+            "playcount"   : "33653"               // The number of plays (int)
+            "level"       : "99.2043"             // The level (float)
+            "SS"          : "4084"                // The number of SS ranks (int)
+            "S"           : "2093"                // The number of S ranks (int)
+            "A"           : "178"                 // The number of A ranks (int)
+            "playtime"    : "2720552"             // The number of seconds the user has played in ranked and loved maps (int)
+	    "last_update" : "YYYY-MM-DD HH:mm:ss" // The last update's timestamp
+        ],[...]
 }]
 ```
