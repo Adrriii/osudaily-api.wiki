@@ -111,6 +111,8 @@ A JSON string containing the information. Depends on the specified type.
 }]
 ```
 
+## Top Users
+
 ### /api/top
 
 ##### Overview
