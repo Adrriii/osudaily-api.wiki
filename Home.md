@@ -21,7 +21,7 @@ Any osudaily user can request an API key from https://osudaily.net/api.php
 ### /api/user
 
 ##### Overview
-Retrieve general user data, with also the possibility of retrieving all the collected data since the registration.
+Retrieve general user data, also with the possibility of retrieving all the collected data since the registration.
 
 ###### URL
     /api/user
