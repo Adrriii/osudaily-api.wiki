@@ -1,6 +1,6 @@
 # osu!daily API
 ## https://osudaily.net/api/
-## Api Version : Alpha 1.0
+## Api Version : Alpha 1.1
 
 ### Overview
 
@@ -149,4 +149,28 @@ A JSON string containing every user's latest information. The rank can be incorr
 	    "last_update" : "YYYY-MM-DD HH:mm:ss" // The last update's timestamp
         ],[...]
 }]
+```
+
+## PP Browser
+
+### /api/pp
+
+##### Overview
+Retrieve the closest rank available for a pp value, or vice-versa.
+
+###### URL
+    /api/pp
+###### Parameters
+- `k` - api key **(required)**.
+- `t` - **(required)** The type of the value you are sending. This is a string of either "rank" or "pp".
+- `v` - **(required)** The value to perform the search, according to the type. If you specified 'pp' in type and '1000' in value, you will get the closest rank for 1000 pp.
+- `m` - mode (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania). Optional, 0 by default.
+###### Response
+A JSON string containing a pair of the closest pp and rank that was found.
+The example below is what has been returned for the request with the parameters `v=1000&t=pp&m=3`
+```javascript
+{
+       "rank"      : "110524",            // The rank of the found user
+       "pp"        : "999.791",           // The pp of the found user
+}
 ```
